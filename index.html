@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Crave The Send — Snowboarding Clothes</title>
-<meta name="description" content="C.T.S. Crave The Send — snowboarding clothes with real snowboard style. Snowboard hoodies, clover camo hoodies, tees, hats and winter clothes for riders who send it. Skateboarding clothes coming soon.">
-<meta name="keywords" content="snowboarding clothes, snowboard style, winter clothes, snowboard hoodie, crave the send, C.T.S., snowboard clothes, skateboarding clothes">
+<meta name="description" content="C.T.S. Crave The Send — snowboarding clothes with real snowboard style. Snowboard hoodies, clover camo hoodies, tees, hats and winter clothes for riders who send it. Skateboarding, fishing and kids clothes too.">
+<meta name="keywords" content="snowboarding clothes, snowboard style, winter clothes, snowboard hoodie, crave the send, C.T.S., snowboard clothes, skateboarding clothes, fishing clothes, kids clothes">
 <meta property="og:title" content="Crave The Send — Snowboarding Clothes">
 <meta property="og:description" content="Snowboarding clothes with real snowboard style. Clover camo hoodies, full-zip hoodies, tees, hats and winter clothes. Crave the send.">
 <meta property="og:type" content="website">
@@ -24,91 +24,281 @@
 </script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #0a0a0a; color: #f2f2f2; font-family: Arial, Helvetica, sans-serif; text-align: center; }
-  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 56px 20px 40px; }
-  header img.logo { max-width: 420px; width: 90%; height: auto; }
-  .sendit { font-size: 3.2em; font-weight: bold; color: #a6ff00; letter-spacing: 2px; text-transform: uppercase; margin: 18px 0 28px; }
-  .btn { display: inline-block; background: #a6ff00; color: #000; font-weight: bold; font-size: 1.2em; padding: 16px 40px; border-radius: 6px; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #070707;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% 0%, rgba(166,255,0,0.07), transparent 70%),
+      linear-gradient(rgba(5,5,5,0.78), rgba(5,5,5,0.86)),
+      url(images/backdrop-mountains.jpg);
+    background-size: auto, auto, cover;
+    background-position: center top, center, center top;
+    background-attachment: scroll, scroll, fixed;
+    color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+  }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+
+  /* Hero */
+  header { padding: 48px 20px 32px; }
+  header img.logo { max-width: 520px; width: 94%; height: auto; }
+  .sendit { font-size: 3.2em; font-weight: bold; color: #a6ff00; letter-spacing: 2px; text-transform: uppercase; margin: 14px 0 24px; text-shadow: 0 0 24px rgba(166,255,0,0.35); }
+  .btn { display: inline-block; background: #a6ff00; color: #000; font-weight: bold; font-size: 1.2em; padding: 16px 40px; border-radius: 6px; text-transform: uppercase; letter-spacing: 1px; }
   .btn:hover { background: #c49a27; }
-  section { padding: 32px 0; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; text-align: left; }
-  .card { background: #161616; border: 1px solid #2a2a2a; border-radius: 10px; overflow: hidden; }
-  .card img { width: 100%; height: auto; display: block; }
+
+  /* Section headings */
+  h2 { font-size: 2em; letter-spacing: 3px; text-transform: uppercase; margin: 8px 0 20px; color: #fff; }
+  h2 .gold { color: #c49a27; }
+  h2 .lime { color: #a6ff00; }
+  section { padding: 36px 0 12px; }
+
+  /* Category tiles */
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .tile { position: relative; display: block; border-radius: 12px; overflow: hidden; border: 2px solid #2a2a2a; }
+  .tile img { width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+  .tile span { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 8px 12px; font-size: 1.5em; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,0.88)); }
+  .tile:hover { border-color: #a6ff00; }
+
+  /* Product grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; text-align: left; }
+  .card { display: block; background: rgba(22,22,22,0.92); border: 1px solid #2a2a2a; border-radius: 10px; overflow: hidden; }
+  .card:hover { border-color: #a6ff00; }
+  .card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #fff; }
   .card-body { padding: 14px 16px; }
-  .card h3 { font-size: 1.1em; color: #fff; }
+  .card h3 { font-size: 1.05em; color: #fff; }
   .price { color: #a6ff00; font-weight: bold; font-size: 1.2em; }
-  .skater img { max-width: 420px; width: 90%; height: auto; }
-  .soon { color: #c49a27; font-weight: bold; font-size: 1.2em; letter-spacing: 1px; text-transform: uppercase; margin-top: 12px; }
-  footer { padding: 40px 20px 48px; border-top: 3px solid #c49a27; color: #888; }
+
+  /* Line banners */
+  .lines { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .line { position: relative; display: block; background: rgba(22,22,22,0.92); border: 1px solid #2a2a2a; border-radius: 12px; overflow: hidden; padding: 18px 10px 14px; }
+  .line img { width: 100%; height: auto; max-height: 260px; object-fit: contain; display: block; }
+  .line span { display: block; margin-top: 10px; font-size: 1.3em; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: #fff; }
+  .line .tag { color: #c49a27; font-size: 0.9em; letter-spacing: 2px; margin-top: 4px; }
+  .line:hover { border-color: #a6ff00; }
+
+  footer { padding: 40px 20px 48px; border-top: 3px solid #c49a27; color: #888; margin-top: 36px; }
   footer .big { font-size: 1.4em; color: #c49a27; font-weight: bold; letter-spacing: 2px; }
   footer a { color: #a6ff00; }
-  @media (max-width: 600px) { .sendit { font-size: 2.2em; } }
+
+  @media (max-width: 700px) {
+    .sendit { font-size: 2.2em; }
+    h2 { font-size: 1.5em; }
+    .tiles { grid-template-columns: 1fr; }
+    .tile img { aspect-ratio: 16 / 9; }
+    .tile span { font-size: 1.3em; }
+    .lines { grid-template-columns: 1fr; }
+    .line img { max-height: 220px; }
+  }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <img class="logo" src="images/logo-rider-only.png" alt="C.T.S. Crave The Send snowboard rider">
+    <img class="logo" src="images/hero-metal-brembo.png" alt="C.T.S. Crave The Send — snowboard rider with metal lettering">
     <p class="sendit">Send it.</p>
     <a class="btn" href="https://crave-the-send.printify.me">Shop the Store</a>
   </div>
 </header>
 
+<!-- Big visual category tiles -->
 <section>
   <div class="wrap">
-    <div class="grid">
-      <div class="card">
-        <img src="images/camo-black-lime.jpg" alt="Black clover camo hoodie">
-        <div class="card-body">
-          <h3>Black Clover Camo Hoodie</h3>
-          <span class="price">$99.99</span>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/camo-green-gold.jpg" alt="Green clover camo hoodie">
-        <div class="card-body">
-          <h3>Green Clover Camo Hoodie</h3>
-          <span class="price">$99.99</span>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/camo-lime-gold.jpg" alt="Lime clover camo hoodie">
-        <div class="card-body">
-          <h3>Lime Clover Camo Hoodie</h3>
-          <span class="price">$99.99</span>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/camo-desert-gold.jpg" alt="Desert clover camo hoodie">
-        <div class="card-body">
-          <h3>Desert Clover Camo Hoodie</h3>
-          <span class="price">$99.99</span>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/tee-black-lime.jpg" alt="Black snowboard t-shirt">
-        <div class="card-body">
-          <h3>Black / Lime Tee</h3>
-          <span class="price">$35.99</span>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/hat-white-lime.jpg" alt="White trucker hat">
-        <div class="card-body">
-          <h3>White / Lime Trucker Hat</h3>
-          <span class="price">$32.99</span>
-        </div>
-      </div>
+    <div class="tiles">
+      <a class="tile" href="#mens">
+        <img src="images/hoodie-snow-black-gold.jpg" alt="Men's clothes">
+        <span>Men's</span>
+      </a>
+      <a class="tile" href="#womens">
+        <img src="images/womens-crop-black-gold.jpg" alt="Women's clothes">
+        <span>Women's</span>
+      </a>
+      <a class="tile" href="#kids">
+        <img src="images/kids-tee-black-gold.jpg" alt="Kids and baby clothes">
+        <span>Kids &amp; Baby</span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="skater">
+<!-- Recommended -->
+<section id="recommended">
   <div class="wrap">
-    <img src="images/logo-skater-metal-gold.png" alt="C.T.S. skateboarding logo — skater mid kickflip">
-    <p class="soon">Skateboarding — coming soon.</p>
+    <h2><span class="lime">Recommended</span></h2>
+    <div class="grid">
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/camo-black-lime.jpg" alt="Black clover camo hoodie">
+        <div class="card-body"><h3>Black Clover Camo Hoodie</h3><span class="price">$99.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/camo-green-gold.jpg" alt="Green clover camo hoodie">
+        <div class="card-body"><h3>Green Clover Camo Hoodie</h3><span class="price">$99.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/camo-lime-gold.jpg" alt="Lime clover camo hoodie">
+        <div class="card-body"><h3>Lime Clover Camo Hoodie</h3><span class="price">$99.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/camo-desert-gold.jpg" alt="Desert clover camo hoodie">
+        <div class="card-body"><h3>Desert Clover Camo Hoodie</h3><span class="price">$99.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/hoodie-snow-black-gold.jpg" alt="Black and gold snowboard hoodie">
+        <div class="card-body"><h3>Black / Gold Snowboard Hoodie</h3><span class="price">$65.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/tee-snow-black-gold.jpg" alt="Black and gold snowboard tee">
+        <div class="card-body"><h3>Black / Gold Snowboard Tee</h3><span class="price">$35.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/tee-black-lime.jpg" alt="Black and lime snowboard tee">
+        <div class="card-body"><h3>Black / Lime Tee</h3><span class="price">$35.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/hawaiian-green-gold.jpg" alt="Green and gold Hawaiian camp shirt">
+        <div class="card-body"><h3>Green / Gold Hawaiian Shirt</h3><span class="price">$89.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/hat-white-lime.jpg" alt="White and lime trucker hat">
+        <div class="card-body"><h3>White / Lime Trucker Hat</h3><span class="price">$32.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/gaiter-black-lime.jpg" alt="Black and lime neck gaiter">
+        <div class="card-body"><h3>Black / Lime Neck Gaiter</h3><span class="price">$24.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/scarf-black-lime.jpg" alt="Black and lime knitted scarf">
+        <div class="card-body"><h3>Black / Lime Knitted Scarf</h3><span class="price">$34.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/kids-tee-black-gold.jpg" alt="Black and gold kids t-shirt">
+        <div class="card-body"><h3>Black / Gold Kids Tee</h3><span class="price">$29.99</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- The lines -->
+<section id="lines">
+  <div class="wrap">
+    <h2>The <span class="gold">Lines</span></h2>
+    <div class="lines">
+      <a class="line" href="https://crave-the-send.printify.me">
+        <img src="images/logo-snowboard-gold.png" alt="Snowboard line — Switch McTwist rider">
+        <span>Snowboard</span>
+      </a>
+      <a class="line" href="https://crave-the-send.printify.me">
+        <img src="images/logo-skater-metal-gold.png" alt="Skateboard line — skater mid kickflip">
+        <span>Skateboard</span>
+      </a>
+      <a class="line" href="https://crave-the-send.printify.me">
+        <img src="images/fisherman-v12.jpg" alt="Fisherman line — fisherman on a log by the campfire">
+        <span>Fisherman</span>
+        <span class="tag">Coming soon</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Men's -->
+<section id="mens">
+  <div class="wrap">
+    <h2><span class="lime">Men's</span></h2>
+    <div class="grid">
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/camo-black-lime.jpg" alt="Black clover camo hoodie">
+        <div class="card-body"><h3>Black Clover Camo Hoodie</h3><span class="price">$99.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/camo-green-gold.jpg" alt="Green clover camo hoodie">
+        <div class="card-body"><h3>Green Clover Camo Hoodie</h3><span class="price">$99.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/hoodie-snow-black-gold.jpg" alt="Black and gold snowboard hoodie">
+        <div class="card-body"><h3>Black / Gold Snowboard Hoodie</h3><span class="price">$65.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/tee-snow-black-gold.jpg" alt="Black and gold snowboard tee">
+        <div class="card-body"><h3>Black / Gold Snowboard Tee</h3><span class="price">$35.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/tee-black-lime.jpg" alt="Black and lime snowboard tee">
+        <div class="card-body"><h3>Black / Lime Tee</h3><span class="price">$35.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/hawaiian-green-gold.jpg" alt="Green and gold Hawaiian camp shirt">
+        <div class="card-body"><h3>Green / Gold Hawaiian Shirt</h3><span class="price">$89.99</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Women's -->
+<section id="womens">
+  <div class="wrap">
+    <h2><span class="gold">Women's</span></h2>
+    <div class="grid">
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/womens-crop-black-gold.jpg" alt="Black and gold women's crop top">
+        <div class="card-body"><h3>Black / Gold Crop Top</h3><span class="price">$32.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/womens-bra-black-gold.jpg" alt="Black and gold women's sports bra">
+        <div class="card-body"><h3>Black / Gold Sports Bra</h3><span class="price">$24.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/womens-dress-black-gold.jpg" alt="Black and gold women's t-shirt dress">
+        <div class="card-body"><h3>Black / Gold T-Shirt Dress</h3><span class="price">$49.99</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Kids & Baby -->
+<section id="kids">
+  <div class="wrap">
+    <h2>Kids <span class="lime">&amp; Baby</span></h2>
+    <div class="grid">
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/kids-tee-black-gold.jpg" alt="Black and gold kids t-shirt">
+        <div class="card-body"><h3>Black / Gold Kids Tee</h3><span class="price">$29.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/youth-hoodie-black-gold.jpg" alt="Black and gold youth full-zip hoodie">
+        <div class="card-body"><h3>Black / Gold Youth Hoodie</h3><span class="price">$54.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/toddler-black-gold.jpg" alt="Black and gold toddler t-shirt">
+        <div class="card-body"><h3>Black / Gold Toddler Tee</h3><span class="price">$24.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/baby-black-gold.jpg" alt="Black and gold baby bodysuit">
+        <div class="card-body"><h3>Black / Gold Baby Bodysuit</h3><span class="price">$24.99</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Hats & Winter -->
+<section id="hats">
+  <div class="wrap">
+    <h2>Hats <span class="gold">&amp; Winter</span></h2>
+    <div class="grid">
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/hat-white-lime.jpg" alt="White and lime trucker hat">
+        <div class="card-body"><h3>White / Lime Trucker Hat</h3><span class="price">$32.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/gaiter-black-lime.jpg" alt="Black and lime neck gaiter">
+        <div class="card-body"><h3>Black / Lime Neck Gaiter</h3><span class="price">$24.99</span></div>
+      </a>
+      <a class="card" href="https://crave-the-send.printify.me">
+        <img src="images/scarf-black-lime.jpg" alt="Black and lime knitted scarf">
+        <div class="card-body"><h3>Black / Lime Knitted Scarf</h3><span class="price">$34.99</span></div>
+      </a>
+    </div>
   </div>
 </section>
 
